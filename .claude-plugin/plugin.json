@@ -1,7 +1,7 @@
 {
   "name": "provenbuild",
   "displayName": "ProvenBuild",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A method that helps Claude deliver software ready to use: checks chosen by risk, tests in real conditions, bugs fixed at the cause, and honest reports of what was and was not tested.",
   "author": { "name": "dnaltavilla" },
   "license": "MIT",
