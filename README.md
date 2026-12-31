@@ -26,7 +26,7 @@ You can ask for fewer checks. The report will then say what was left out.
 
 ## Privacy
 
-The plugin is made only of text instructions. It has no scripts, hooks or servers, it collects no data and it sends nothing to other services.
+The plugin is made only of text instructions. It runs nothing by itself, it collects no data and it sends nothing to other services.
 
 ## Limits
 
