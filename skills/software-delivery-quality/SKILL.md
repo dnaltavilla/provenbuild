@@ -19,7 +19,7 @@ Before starting, consider what happens if the change is wrong, not how long it i
 |---|---|---|
 | **Low** | Label, colour, text | Look at the result where it appears, including other languages and small windows |
 | **Medium** | New feature, behaviour of a screen, contained bug | Short feature sheet, a draft if the screen is new, the relevant ones of the ten questions, tests of the parts touched and regression |
-| **High** | Saving and migrating data, access and security, updates, installation, startup, code used by many parts | The whole method, backup and way back tested, full tests on the final product |
+| **High** | Saving and migrating data, access and security, updates, setup, startup, code used by many parts | The whole method, backup and way back tested, full tests on the final product |
 
 A new project or a version to be distributed follows the whole method. When in doubt between two levels, choose the higher one. Do not turn a small touch-up into a procedure.
 
@@ -41,7 +41,7 @@ Read the file when the change falls into the case shown, before designing and ag
 | Network, access, passwords, confidential data, files or data received from others | `references/security.md` |
 | Databases, file formats, saved settings, backups, updating from earlier versions | `references/data-and-migrations.md` |
 | Several operating systems or devices | `references/platforms.md` |
-| New or updated libraries, a package to be distributed | `references/dependencies.md` |
+| New or updated libraries, a product to be distributed | `references/dependencies.md` |
 | Speed, startup, resource use, importing or converting data, unstable tests, choice of tools | `references/testing.md` |
 
 ## 1. Before the code
@@ -111,7 +111,7 @@ Answer with a test, not from memory. Skip those that do not apply.
 
 ### Documentation
 
-Update it together with the change, not afterwards, when architecture, interfaces for other programs (APIs), configuration, installation, updating, dependencies or recovery change. Describe what the code does not say by itself: choices, limits, procedures. Try the commands you write. A touch-up does not need it.
+Update it together with the change, not afterwards, when architecture, interfaces for other programs (APIs), options, setup, updating, dependencies or recovery change. Describe what the code does not say by itself: choices, limits, procedures. Try every instruction you write. A touch-up does not need it.
 
 ## 3. When a bug arrives
 
@@ -138,7 +138,7 @@ Severity depends on real use: a graphical defect which an audience can see, or w
 
 ## 4. Delivery
 
-1. **Test what the user will really receive:** the built program, the published site or the installed package, with real settings, a first start and an update from the previous version. If a test switches off or simulates something, a test with that thing switched on is needed too. Use copies of the user's data, never the originals.
+1. **Test what the user will really receive:** the built program, the published site or the app after its setup, with real settings, a first start and an update from the previous version. If a test switches off or simulates something, a test with that thing switched on is needed too. Use copies of the user's data, never the originals.
 2. **Take a tour as a user:** one complete, typical use, from beginning to end. Look at the screens: no automatic test reports cut-off texts, elements stuck together, inconsistent titles and unclear names.
 3. **Review with fresh eyes:** try to make the work fail, starting from the request and not from your own explanations.
 4. **Measure speed and startup** and compare them with the previous version, if the change can affect them or the version is important.
